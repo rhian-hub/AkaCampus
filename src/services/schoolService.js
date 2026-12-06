@@ -1,4 +1,28 @@
 const trackSubjects = {
+  BSCpE: ["Computer Engineering Fundamentals", "Digital Logic Design", "Programming Fundamentals", "Microprocessors", "Computer Architecture", "Data Communications", "Embedded Systems", "Computer Networks", "Software Engineering", "Engineering Design", "Computer Engineering Practicum", "Capstone Project"],
+  DSAI: ["Data Collection Fundamentals", "Data Annotation", "Data Quality Assurance", "Machine Learning Basics", "Artificial Intelligence Concepts", "Data Annotation Practicum", "AI Project Preparation", "Industry Competency"],
+  AIPA: ["AI Prompting Fundamentals", "Prompt Engineering", "Workflow Automation", "AI Tools and Applications", "Automation Design", "Data Handling", "AI Prompting Practicum", "Industry Competency"],
+  BSRT: ["Human Anatomy and Physiology", "Radiographic Positioning", "Radiologic Physics", "Radiation Protection", "Image Production", "Radiographic Procedures", "Computed and Digital Imaging", "Radiologic Pathology", "Clinical Internship", "Radiologic Technology Review"],
+  BSPharm: ["Pharmaceutical Chemistry", "Pharmacognosy", "Drug Delivery Systems", "Pharmacology", "Dispensing Pharmacy", "Hospital Pharmacy", "Community Pharmacy", "Pharmaceutical Calculations", "Clinical Pharmacy", "Pharmacy Internship"],
+  BSBio: ["General Biology", "Cell and Molecular Biology", "Genetics", "Microbiology", "Biochemistry", "Ecology", "Animal and Plant Biology", "Evolution", "Biological Research", "Biology Practicum"],
+  BSMLS: ["Clinical Chemistry", "Hematology", "Microbiology and Parasitology", "Clinical Microscopy", "Immunology and Serology", "Blood Banking", "Histopathology", "Medical Laboratory Management", "Clinical Internship", "Medical Technology Review"],
+  HealthTech: ["Health Services Fundamentals", "Human Anatomy", "Basic Clinical Procedures", "Health Records", "Patient Care", "Health Laboratory Basics", "Community Health", "Clinical Practicum"],
+  PharmTech: ["Pharmacy Fundamentals", "Drug Information", "Dispensing Procedures", "Pharmaceutical Calculations", "Inventory and Storage", "Patient Assistance", "Community Pharmacy Practicum", "Industry Competency"],
+  MedLabTech: ["Medical Laboratory Fundamentals", "Clinical Microscopy", "Hematology", "Microbiology", "Specimen Collection", "Laboratory Safety", "Clinical Practicum", "Industry Competency"],
+  RadLabTech: ["Radiologic Laboratory Fundamentals", "Radiographic Equipment", "Radiation Safety", "Radiographic Procedures", "Image Processing", "Patient Care", "Clinical Practicum", "Industry Competency"],
+  MidwiferyTech: ["Maternal and Child Health", "Prenatal Care", "Intrapartum Care", "Postnatal Care", "Newborn Care", "Family Planning", "Community Midwifery", "Clinical Practicum"],
+  BSFS: ["Introduction to Forensic Science", "Crime Scene Investigation", "Forensic Biology", "Forensic Chemistry", "Evidence Collection", "Forensic Toxicology", "Criminalistics", "Forensic Laboratory Practice", "Legal Medicine", "Forensic Report Writing", "Forensic Practicum", "Research in Forensic Science"],
+  BPED: ["Foundations of Physical Education", "Anatomy and Physiology", "Human Movement", "Fitness and Wellness", "Sports and Recreation", "Coaching Principles", "Adapted Physical Education", "Dance and Rhythm", "Physical Education Practicum", "Sports Management", "Action Research", "Licensure Exam Preparation"],
+  BCAED: ["Introduction to Culture and Arts", "Creative Expression", "Arts Education Foundations", "Philippine Arts and Culture", "Visual Arts", "Performing Arts", "Arts Integration", "Community-Based Arts", "Arts Curriculum", "Cultural Heritage", "Teaching Practicum", "Arts Research"],
+  BAComm: ["Communication Theory", "Media Writing", "Broadcasting", "Print and Digital Media", "Public Relations", "Communication Research", "Media Ethics", "Event Communication", "Multimedia Production", "Communication Campaigns", "Media Practicum", "Communication Seminar"],
+  BAELS: ["Introduction to Linguistics", "English Grammar", "Academic Writing", "World Literature", "Discourse Analysis", "English Language Teaching", "Applied Linguistics", "Translation Studies", "Research Writing", "Media and Communication", "Language Practicum", "Capstone Project"],
+  MPA: ["Public Administration Theory", "Public Policy", "Local Governance", "Public Finance", "Human Resource Management", "Development Administration", "Research Methods", "Capstone or Thesis"],
+  HST: ["Hospitality Industry Orientation", "Food and Beverage Services", "Housekeeping Operations", "Front Office Service", "Hospitality Practicum", "Customer Service", "Event Operations", "Industry Competency"],
+  BMST: ["Marketing Fundamentals", "Business Communication", "Sales Techniques", "Customer Service", "Digital Marketing", "Retail Operations", "Business Practicum", "Industry Competency"],
+  CAST: ["Computer Systems Fundamentals", "Hardware Servicing", "Operating Systems", "Networking Basics", "Computer Applications", "Systems Maintenance", "ICT Practicum", "Industry Competency"],
+  CMST: ["Communication Fundamentals", "Media Production", "Graphic Communication", "Digital Content", "Event Coverage", "Public Communication", "Communication Practicum", "Industry Competency"],
+  BSEntrep: ["Entrepreneurial Mindset", "Opportunity Seeking", "Business Model Development", "Small Business Management", "Marketing Strategy", "Financial Planning", "Operations Management", "Innovation and Creativity", "Business Plan Development", "E-Commerce", "Enterprise Practicum", "Entrepreneurship Capstone"],
+  NCII: ["Tourism Industry Orientation", "Tourism Promotion Basics", "Destination Knowledge", "Customer Service", "Tour Packaging", "Marketing Communication", "Tourism Promotion Practicum", "Industry Competency Assessment"],
   BSMT: ["Introduction to Marine Transportation", "Maritime English", "Shipboard Familiarization", "Navigation I", "Cargo Handling and Stowage", "Meteorology and Oceanography", "Marine Safety and Survival", "Navigation II", "Ship Operations", "Maritime Law", "Bridge Team Management", "Marine Transportation Internship"],
   BSMarE: ["Marine Engineering Fundamentals", "Basic Electricity", "Engineering Mathematics", "Internal Combustion Engines", "Marine Power Plants", "Marine Auxiliary Machinery", "Fluid Mechanics", "Shipboard Electrical Systems", "Marine Engineering Safety", "Automation and Controls", "Engine Room Resource Management", "Marine Engineering Internship"],
   BSCA: ["Introduction to Customs Administration", "Tariff Systems", "Customs Laws and Regulations", "International Trade", "Importation and Exportation Procedures", "Customs Brokerage", "Warehousing and Logistics", "Border Management", "Valuation and Classification", "Customs Auditing", "Supply Chain Management", "Customs Practicum"],
@@ -65,7 +89,7 @@ const schools = [
     name: "Aklan Catholic College",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
+    type: "Private",
     description: "Aklan Catholic College (ACC) is a private Catholic higher education institution located in Kalibo, Aklan. Established on July 9, 1945, it is one of the oldest educational institutions in the province.",
     about: "The college provides quality education through undergraduate and graduate programs in fields such as Information Technology, Business Administration, Accountancy, Nursing, Criminology, Hospitality Management, Tourism, and Teacher Education. With its commitment to academic excellence, Christian values, and community development, Aklan Catholic College aims to develop knowledgeable, skilled, and responsible individuals prepared for their chosen careers.",
     address: "Archbishop Gabriel M. Reyes Street, Kalibo, 5600 Aklan, Philippines",
@@ -160,7 +184,7 @@ const schools = [
     name: "Aklan Polytechnic College",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
+    type: "Private",
     description: "Aklan Polytechnic College (APC) is a private educational institution located in Kalibo, Aklan. Established on June 7, 1987, the college initially offered vocational and technical programs before expanding into maritime education, business, nursing, and tourism.",
     about: "It is particularly known for its maritime programs and commitment to developing skilled and globally competitive professionals. The institution provides higher education as well as junior and senior high school programs. Guided by its core values of Discipline, Knowledge, and Service, Aklan Polytechnic College aims to provide quality education and prepare students for their future careers.",
     address: "Quezon Avenue, Poblacion, Kalibo, 5600 Aklan, Philippines",
@@ -228,7 +252,7 @@ const schools = [
     name: "Altavas College",
     location: "Altavas",
     province: "Aklan",
-    type: "College",
+    type: "Public",
     description: "Altavas College is a public local college located in Sitio Pupos, Barangay Poblacion, Altavas, Aklan. Established in 2003 through a municipal government initiative, the institution was created to provide accessible and affordable higher education for students in Altavas and nearby communities.",
     about: "It offers educational opportunities in fields such as Criminology and Teacher Education, aiming to develop knowledgeable, skilled, and responsible graduates who can contribute to their communities and society.",
     address: "Sitio Pupos, Barangay Poblacion, Altavas, Aklan, Philippines",
@@ -288,7 +312,7 @@ const schools = [
     name: "Balete Community College",
     location: "Balete",
     province: "Aklan",
-    type: "College",
+    type: "Public",
     description: "Balete Community College (BCC) is a public local higher education institution located in the Municipality of Balete, Aklan.",
     about: "It serves students from Balete and nearby communities by providing access to local higher education opportunities. As a community-based college, it aims to make tertiary education more accessible and support the development of skilled, knowledgeable, and responsible individuals who can contribute to the growth of their community and the province of Aklan.",
     address: "Miguel F. Calizo Street, Balete, 5614 Aklan, Philippines",
@@ -351,7 +375,7 @@ const schools = [
     name: "Batan Integrated College of Technology",
     location: "Batan",
     province: "Aklan",
-    type: "College",
+    type: "Public",
     description: "Batan Integrated College of Technology (BICT) is a public local higher education institution located in Barangay Poblacion, Batan, Aklan.",
     about: "Supported by the local government, the college provides accessible higher education opportunities for students in Batan and nearby communities. It aims to develop knowledgeable, skilled, and competent individuals through academic and practical learning experiences. As a community-based institution, BICT contributes to local educational development by helping students prepare for professional careers and future employment.",
     address: "Poblacion, Batan, 5615 Aklan, Philippines",
@@ -400,7 +424,7 @@ const schools = [
     name: "Garcia College of Technology",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
+    type: "Private",
     description: "Garcia College of Technology (GCT) is a private educational institution located in Kalibo, Aklan. Established in 1968 by Don Florencio M. Garcia and Doña Enrica Reyes Garcia, the college was founded to provide accessible education and respond to the growing technological and educational needs of students in Aklan and neighboring provinces.",
     about: "It offers academic programs in engineering, information technology, business, accountancy, and other professional fields. The institution is committed to providing affordable and accessible quality education while developing students' knowledge, skills, and capabilities to prepare them for their chosen careers and contribute to society.",
     address: "Osmeña Avenue, Estancia, Kalibo, 5600 Aklan, Philippines",
@@ -464,80 +488,270 @@ const schools = [
     name: "Malay College",
     location: "Malay",
     province: "Aklan",
-    type: "College",
-    description: "A higher education institution located in Malay, Aklan. Program information will be added as it becomes available.",
-    about: "This profile introduces Malay College in the AkaCampus directory. Contact the institution directly for current academic and admission information.",
-    address: "Malay, Aklan",
-    email: "",
-    phone: "",
-    website: "",
-    courses: [],
-    requirements: [],
-    admissionSteps: []
+    type: "Public",
+    description: "Malay College is a public local higher education institution located in Barangay Balusbos, Municipality of Malay, Aklan. Established in 2019 through Municipal Ordinance No. 396, the institution was created to provide accessible and affordable tertiary education to residents of Malay and nearby communities.",
+    about: "It offers academic and technical-vocational learning opportunities designed to develop students' knowledge, practical skills, and professional competencies. With its focus on accessible education, tourism, hospitality, and technical training, Malay College aims to prepare graduates for employment and contribute to the economic and social development of the municipality.",
+    address: "Barangay Balusbos, Malay, 5608 Aklan, Philippines",
+    email: "malaycollege.ph@gmail.com",
+    phone: "(036) 288-8905 / (036) 288-8903",
+    website: "http://www.malaycollge.edu.ph/",
+    applicationUrl: "https://mcc.edu.ph/admission-applicant/form",
+    courses: [
+      { id: "mcc-1", name: "BS Tourism Management", abbreviation: "BSTM", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSTM", 4) },
+      { id: "mcc-2", name: "BS Hospitality Management", abbreviation: "BSHM", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSHM", 4) },
+      { id: "mcc-3", name: "BS Entrepreneurship", abbreviation: "BSEntrep", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSEntrep", 4) },
+      { id: "mcc-4", name: "Tourism Promotion Services", abbreviation: "NC II", degree: "Technical-Vocational", category: "Technical-Vocational Programs", curriculum: buildCurriculum("NCII", 1) }
+    ],
+    requirements: [
+      {
+        category: "Incoming Freshmen",
+        items: [
+          "Accomplished Online Application Form",
+          "Two (2) 2 x 2 ID pictures",
+          "One (1) 1 x 1 ID picture",
+          "Long brown envelope",
+          "Senior High School Report Card (Form 138)",
+          "Junior High School / Senior High School Report Card",
+          "PSA Birth Certificate",
+          "Barangay Certificate of Residency",
+          "Certificate of Good Moral Character"
+        ]
+      },
+      {
+        category: "Transferees",
+        items: [
+          "Accomplished Online Application Form",
+          "Two (2) 2 x 2 ID pictures",
+          "One (1) 1 x 1 ID picture",
+          "Long brown envelope",
+          "Transcript of Records or Copy of Grades",
+          "Honorable Dismissal",
+          "PSA Birth Certificate",
+          "Barangay Certificate of Residency",
+          "Certificate of Good Moral Character"
+        ]
+      }
+    ],
+    admissionSteps: [
+      "Complete the online application form.",
+      "Print and submit the application form with the required documents.",
+      "Undergo application evaluation.",
+      "Take the College Admission Test (CAT), if qualified.",
+      "Receive the admission result.",
+      "Complete the required assessments and interviews.",
+      "Submit final credentials to the Registrar's Office.",
+      "Proceed with enrollment."
+    ]
   },
   {
     id: 9,
     name: "Northwestern Visayan Colleges",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
-    description: "A higher education institution located in Kalibo, Aklan. Program information will be added as it becomes available.",
-    about: "This profile introduces Northwestern Visayan Colleges in the AkaCampus directory. Contact the institution directly for current academic and admission information.",
-    address: "Kalibo, Aklan",
-    email: "",
-    phone: "",
-    website: "",
-    courses: [],
-    requirements: [],
-    admissionSteps: []
+    type: "Private",
+    description: "Northwestern Visayan Colleges (NVC) is a private, non-sectarian educational institution located in Estancia, Kalibo, Aklan. Established on April 7, 1948, the institution has a long history of providing educational opportunities to students in Aklan and neighboring provinces.",
+    about: "It offers programs ranging from basic education to undergraduate and graduate studies, with academic fields including Education, Communication, Tourism, Hospitality Management, Business, Computer Science, Forensic Science, and Criminology. Through its commitment to academic excellence, research, and community service, NVC aims to develop knowledgeable, responsible, and globally competitive individuals prepared for their professional careers.",
+    address: "National Highway, Estancia, Kalibo, 5600 Aklan, Philippines",
+    email: "external_affairs@nvc.edu.ph",
+    phone: "(036) 262-3439 / 0938-822-6705",
+    website: "https://nvc.edu.ph/",
+    guidancePhone: "0966-173-2823",
+    libraryEmail: "library@nvc.edu.ph",
+    courses: [
+      { id: "nvc-1", name: "BS Criminology", abbreviation: "BSCrim", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSCrim", 4) },
+      { id: "nvc-2", name: "BS Forensic Science", abbreviation: "BSFS", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSFS", 4) },
+      { id: "nvc-3", name: "Bachelor of Elementary Education", abbreviation: "BEEd", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BEEd", 4) },
+      { id: "nvc-4", name: "Bachelor of Secondary Education", abbreviation: "BSEd", degree: "Undergraduate", category: "College / Undergraduate Programs", description: "Majors: English, Mathematics, Filipino, and Social Studies", curriculum: buildCurriculum("BSEd", 4) },
+      { id: "nvc-5", name: "Bachelor of Physical Education", abbreviation: "BPED", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BPED", 4) },
+      { id: "nvc-6", name: "Bachelor of Culture and Arts Education", abbreviation: "BCAED", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BCAED", 4) },
+      { id: "nvc-7", name: "BS Hospitality Management", abbreviation: "BSHM", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSHM", 4) },
+      { id: "nvc-8", name: "BS Tourism Management", abbreviation: "BSTM", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSTM", 4) },
+      { id: "nvc-9", name: "BS Business Administration", abbreviation: "BSBA", degree: "Undergraduate", category: "College / Undergraduate Programs", description: "Majors: Financial Management, Human Resource Management, and Marketing Management", curriculum: buildCurriculum("BSBA", 4) },
+      { id: "nvc-10", name: "BS Computer Science", abbreviation: "BSCS", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSCS", 4) },
+      { id: "nvc-11", name: "BA Communication", abbreviation: "BAComm", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BAComm", 4) },
+      { id: "nvc-12", name: "BA English Language Studies", abbreviation: "BAELS", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BAELS", 4) },
+      { id: "nvc-13", name: "Master of Arts in Education", abbreviation: "MAEd", degree: "Graduate", category: "Graduate Programs", description: "Specializations: Educational Management, Mathematics, and English", curriculum: buildCurriculum("MAEd", 2) },
+      { id: "nvc-14", name: "Master in Public Administration", abbreviation: "MPA", degree: "Graduate", category: "Graduate Programs", description: "Concentrations: Local Government Management, Public Financial Management, Human Resource Management, and Rural Development", curriculum: buildCurriculum("MPA", 2) },
+      { id: "nvc-15", name: "Hospitality Services Technology", abbreviation: "HST", degree: "Diploma", category: "Technical-Vocational Programs", curriculum: buildCurriculum("HST", 3) },
+      { id: "nvc-16", name: "Business Marketing Services Technology", abbreviation: "BMST", degree: "Diploma", category: "Technical-Vocational Programs", curriculum: buildCurriculum("BMST", 3) },
+      { id: "nvc-17", name: "Computer Application Servicing Technology", abbreviation: "CAST", degree: "Diploma", category: "Technical-Vocational Programs", curriculum: buildCurriculum("CAST", 3) },
+      { id: "nvc-18", name: "Communication and Media Services Technology", abbreviation: "CMST", degree: "Diploma", category: "Technical-Vocational Programs", curriculum: buildCurriculum("CMST", 3) },
+      { id: "nvc-19", name: "Food and Beverage Services NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-20", name: "Housekeeping NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-21", name: "Bookkeeping NC III", abbreviation: "NC III", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-22", name: "Customer Service NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-23", name: "Tourism Promotion Services NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-24", name: "Driving NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-25", name: "Real Estate Services NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("NCII", 1) },
+      { id: "nvc-26", name: "Computer Systems Servicing NC II", abbreviation: "NC II", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("CAST", 1) },
+      { id: "nvc-27", name: "Events Management Services NC III", abbreviation: "NC III", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("HST", 1) },
+      { id: "nvc-28", name: "Visual Graphic Design NC III", abbreviation: "NC III", degree: "TESDA Qualification", category: "TESDA Short Courses / Qualifications", curriculum: buildCurriculum("CMST", 1) }
+    ],
+    requirements: [
+      {
+        category: "Incoming College Freshmen",
+        items: [
+          "PSA Birth Certificate (original copy)",
+          "Senior High School Report Card / Form 138 (1 original and 2 photocopies)",
+          "Certificate of Good Moral Character (original copy)",
+          "Form 137 / SF 10 Student's Permanent Record (original copy)",
+          "Two (2) recent 2 x 2 ID pictures",
+          "One (1) long white folder",
+          "One (1) long brown envelope"
+        ]
+      },
+      {
+        category: "College Transferees",
+        items: [
+          "NSTP Serial Number",
+          "Honorable Dismissal / Transfer Credentials",
+          "True Copy of Grades from previous college or colleges",
+          "Submit all regular college admission requirements"
+        ]
+      },
+      {
+        category: "Graduate School Applicants",
+        items: [
+          "PSA Birth Certificate (original copy)",
+          "Marriage Certificate, if applicable to a married woman",
+          "Undergraduate Transcript of Records",
+          "Honorable Dismissal",
+          "Two (2) recent 2 x 2 ID pictures",
+          "One (1) long white folder",
+          "One (1) long brown envelope"
+        ]
+      }
+    ],
+    admissionSteps: [
+      "Choose your preferred academic program from NVC's available offerings.",
+      "Prepare the required documents for your applicant classification.",
+      "Visit the Admissions or Registrar's Office and submit your application documents.",
+      "The school verifies your academic records and admission credentials.",
+      "Complete enrollment requirements with the Registrar and relevant school offices.",
+      "Finalize registration and obtain your enrollment documents and class schedule."
+    ]
   },
   {
     id: 10,
     name: "Saint Gabriel College",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
-    description: "A higher education institution located in Kalibo, Aklan. Program information will be added as it becomes available.",
-    about: "This profile introduces Saint Gabriel College in the AkaCampus directory. Contact the institution directly for current academic and admission information.",
-    address: "Kalibo, Aklan",
-    email: "",
-    phone: "",
-    website: "",
-    courses: [],
-    requirements: [],
-    admissionSteps: []
-  },
-  {
-    id: 11,
-    name: "Santo Niño Seminary",
-    location: "Numancia",
-    province: "Aklan",
-    type: "College",
-    description: "A higher education institution located in Numancia, Aklan. Program information will be added as it becomes available.",
-    about: "This profile introduces Santo Niño Seminary in the AkaCampus directory. Contact the institution directly for current academic and admission information.",
-    address: "Numancia, Aklan",
-    email: "",
-    phone: "",
-    website: "",
-    courses: [],
-    requirements: [],
-    admissionSteps: []
+    type: "Private",
+    description: "Saint Gabriel College (SGC) is a private, non-sectarian educational institution located in Old Buswang, Kalibo, Aklan. Established in June 1971 as a nursing school, the institution has developed into a college offering education in health sciences and other academic fields.",
+    about: "It provides programs designed to develop knowledgeable, skilled, and competent professionals, particularly in healthcare and allied medical services. Through its commitment to quality education and practical training, Saint Gabriel College aims to prepare students for professional careers and enable them to contribute to the healthcare needs of their communities.",
+    address: "Old Buswang, Kalibo, 5600 Aklan, Philippines",
+    email: "saintgabrielcollegestve2006@gmail.com",
+    phone: "(036) 268-4454 / (036) 268-9055",
+    website: "http://www.sgc.edu.ph/",
+    courses: [
+      { id: "sgc-1", name: "BS Nursing", abbreviation: "BSN", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSN", 4) },
+      { id: "sgc-2", name: "BS Radiologic Technology", abbreviation: "BSRT", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSRT", 4) },
+      { id: "sgc-3", name: "BS Pharmacy", abbreviation: "BSPharm", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSPharm", 4) },
+      { id: "sgc-4", name: "BS Biology", abbreviation: "BSBio", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSBio", 4) },
+      { id: "sgc-5", name: "BS Medical Technology / Medical Laboratory Science", abbreviation: "BSMLS", degree: "Undergraduate", category: "College / Undergraduate Programs", curriculum: buildCurriculum("BSMLS", 4) },
+      { id: "sgc-6", name: "Health Services Technology", abbreviation: "HST", degree: "Three-Year Diploma", category: "Recognized Diploma Programs", curriculum: buildCurriculum("HealthTech", 3) },
+      { id: "sgc-7", name: "Pharmacy Technology", abbreviation: "PharmTech", degree: "Three-Year Diploma", category: "Recognized Diploma Programs", curriculum: buildCurriculum("PharmTech", 3) },
+      { id: "sgc-8", name: "Medical Laboratory Technology", abbreviation: "MedLabTech", degree: "Three-Year Diploma", category: "Recognized Diploma Programs", curriculum: buildCurriculum("MedLabTech", 3) },
+      { id: "sgc-9", name: "Radiologic Laboratory Technology", abbreviation: "RadLabTech", degree: "Three-Year Diploma", category: "Recognized Diploma Programs", curriculum: buildCurriculum("RadLabTech", 3) },
+      { id: "sgc-10", name: "Midwifery Technology", abbreviation: "MidwiferyTech", degree: "Three-Year Diploma", category: "Recognized Diploma Programs", curriculum: buildCurriculum("MidwiferyTech", 3) }
+    ],
+    requirements: [
+      {
+        category: "Incoming Freshmen - During Enrollment",
+        items: [
+          "Grade 12 Report Card (Form 138), back-to-back copy of the 2nd or 3rd quarter",
+          "One (1) recent 2 x 2 ID picture with white background and collared shirt"
+        ]
+      },
+      {
+        category: "Incoming Freshmen - After Enrollment",
+        items: [
+          "Original Grade 12 Report Card (Form 138)",
+          "Original Certificate of Good Moral Character",
+          "Original PSA Birth Certificate",
+          "Two (2) 2 x 2 ID pictures"
+        ]
+      },
+      {
+        category: "Transferees - During Enrollment",
+        items: [
+          "True Copy of Grades",
+          "Honorable Dismissal / Transfer Credentials",
+          "Certificate of Good Moral Character",
+          "One (1) recent 2 x 2 ID picture"
+        ]
+      },
+      {
+        category: "Transferees - After Enrollment",
+        items: [
+          "Original True Copy of Grades",
+          "Original Honorable Dismissal / Transfer Credentials",
+          "Original Certificate of Good Moral Character",
+          "Original PSA Birth Certificate",
+          "Two (2) 2 x 2 ID pictures"
+        ]
+      }
+    ],
+    admissionSteps: [
+      "Access the Saint Gabriel College online enrollment portal and complete the application.",
+      "Select your preferred degree or diploma program.",
+      "Upload digital copies of the required admission documents.",
+      "Wait for the Admissions Office to verify the submitted documents.",
+      "Complete enrollment and submit the required original documents."
+    ]
   },
   {
     id: 12,
     name: "STI College – Kalibo",
     location: "Kalibo",
     province: "Aklan",
-    type: "College",
-    description: "A higher education institution located in Kalibo, Aklan. Program information will be added as it becomes available.",
-    about: "This profile introduces STI College – Kalibo in the AkaCampus directory. Contact the institution directly for current academic and admission information.",
-    address: "Kalibo, Aklan",
+    type: "Private",
+    description: "STI College – Kalibo is a private, non-sectarian higher education institution located in Capitol Site, Kalibo, Aklan. It is part of the STI Education Services Group, a nationwide network of schools offering college, senior high school, and technical-vocational programs.",
+    about: "The campus offers programs in information technology, computer engineering, hospitality management, and tourism management.",
+    address: "Capitol Site, Estancia, Kalibo, Aklan 5600, Philippines",
     email: "",
-    phone: "",
-    website: "",
-    courses: [],
-    requirements: [],
-    admissionSteps: []
+    phone: "(036) 268-3881",
+    website: "https://www.sti.edu",
+    facebook: "https://www.facebook.com/kalibo.sti.edu",
+    applicationUrl: "https://apply.sti.edu/",
+    courses: [
+      { id: "sti-1", name: "BS Information Technology", abbreviation: "BSIT", degree: "Undergraduate", category: "College Degree Programs", description: "Software development, networking, and IT systems", curriculum: buildCurriculum("BSIT", 4) },
+      { id: "sti-2", name: "BS Computer Engineering", abbreviation: "BSCpE", degree: "Undergraduate", category: "College Degree Programs", description: "Computer hardware, software, and embedded systems", curriculum: buildCurriculum("BSCpE", 4) },
+      { id: "sti-3", name: "BS Hospitality Management", abbreviation: "BSHM", degree: "Undergraduate", category: "College Degree Programs", description: "Hotel, restaurant, and hospitality operations", curriculum: buildCurriculum("BSHM", 4) },
+      { id: "sti-4", name: "BS Tourism Management", abbreviation: "BSTM", degree: "Undergraduate", category: "College Degree Programs", description: "Tourism, travel, and tourism operations", curriculum: buildCurriculum("BSTM", 4) },
+      { id: "sti-5", name: "Data Collection and Annotation – Data Science-Artificial Intelligence", abbreviation: "DS-AI LII", degree: "TESDA Program", category: "TESDA Programs", description: "Level II", curriculum: buildCurriculum("DSAI", 1) },
+      { id: "sti-6", name: "AI Prompting and Automation", abbreviation: "AI LIII", degree: "TESDA Program", category: "TESDA Programs", description: "Level III", curriculum: buildCurriculum("AIPA", 1) }
+    ],
+    requirements: [
+      {
+        category: "Freshmen",
+        items: [
+          "Original Grade 12 Report Card (SF9-SHS)",
+          "Original Form 137 (SF10-SHS)",
+          "PSA-issued Birth Certificate",
+          "Certificate of Good Moral Character",
+          "Medical Certificate with chest X-ray results"
+        ]
+      },
+      {
+        category: "Transferees",
+        items: [
+          "Certificate of Transfer (Honorable Dismissal)",
+          "Official Transcript of Records",
+          "PSA-issued Birth Certificate",
+          "Certificate of Good Moral Character",
+          "Medical Certificate with chest X-ray results"
+        ]
+      }
+    ],
+    admissionSteps: [
+      "Apply online through the STI Online Application Portal.",
+      "Select STI College – Kalibo.",
+      "Complete the application form.",
+      "Pay the required reservation fee.",
+      "Submit proof of payment for validation.",
+      "Prepare and submit the required admission documents to the Registrar's Office."
+    ]
   }
 ];
 
