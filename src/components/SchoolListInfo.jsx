@@ -9,7 +9,9 @@ export function SchoolInformation({ school }) {
     ["Website", school?.website],
     ["Additional campus", school?.additionalCampus],
     ["College Registrar Email", school?.registrarEmail],
-    ["College Registrar Telephone", school?.registrarPhone]
+    ["College Registrar Telephone", school?.registrarPhone],
+    ["Guidance Phone", school?.guidancePhone],
+    ["Library Email", school?.libraryEmail]
   ];
 
   return (
