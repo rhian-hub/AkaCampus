@@ -1,4 +1,4 @@
-function AdmissionContent({ requirements, steps }) {
+function AdmissionContent({ requirements, steps, admissionNote }) {
   return (
     <div className="admission-layout">
       <section>
@@ -28,6 +28,7 @@ function AdmissionContent({ requirements, steps }) {
       <aside className="content-card admission-process">
         <span className="eyebrow">HOW TO APPLY</span>
         <h2>Application process</h2>
+        {admissionNote && <p className="muted">{admissionNote}</p>}
         {steps?.length ? (
           <ol className="steps-list">
             {steps.map((step, index) => (
