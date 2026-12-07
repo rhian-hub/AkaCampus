@@ -1,38 +1,510 @@
-.App {
-  text-align: center;
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap");
+
+/* ---------- Tokens ---------- */
+/* The original tokens are unchanged, because SideNav and Home depend on them.
+   New tokens for the page redesign are added at the bottom of this block. */
+:root {
+  --ivory: #ffffff;
+  --paper: #ffffff;
+  --charcoal: #2b2e2c;
+  --stone: #686c66;
+  --forest: #1f4a38;
+  --forest-deep: #163828;
+  --gold: #c4a64f;
+  --gold-ink: #7a6636;
+  --gold-soft: #efe6cc;
+  --line: #e2dbc6;
+
+  --font-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --r-card: 14px;
+  --r-control: 8px;
+
+  /* Redesign additions: gold leads, black and white support, green is a small accent */
+  --black: #111111;
+  --white: #ffffff;
+  --gold-wash: #fbf6e4;
+  --shadow-card: 0 8px 24px rgba(17, 17, 17, 0.07);
+  --shadow-lift: 0 16px 34px rgba(17, 17, 17, 0.15);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 84px 24px 56px;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--charcoal);
+}
+h1 { font-size: clamp(2rem, 4.2vw, 3rem); letter-spacing: -0.015em; }
+h2 { font-size: 1.55rem; letter-spacing: -0.01em; }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 0.9rem; }
+
+a { color: var(--forest); text-underline-offset: 3px; }
+a:hover { color: var(--forest-deep); }
+
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 3px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.muted { color: var(--stone); }
+
+/* ---------- Layout ---------- */
+.page {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Page banner: a forest green panel with a gold glow and a thick gold base */
+.page-intro {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  padding: 2.25rem 2.5rem;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(196, 166, 79, 0.32), transparent 45%),
+    var(--forest);
+  border-bottom: 6px solid var(--gold);
+  border-radius: var(--r-card);
+  color: var(--white);
+}
+.page-intro h1 { margin: 0.35rem 0 0.75rem; color: var(--white); }
+.page-intro p {
+  max-width: 62ch;
+  margin: 0;
+  color: #dcdcd6;
+  font-size: 1.05rem;
+}
+.page-intro .eyebrow { color: var(--gold); }
+.page-intro :focus-visible { outline-color: var(--gold); }
+.page-intro.compact { margin-bottom: 1.75rem; }
+
+.eyebrow {
+  display: block;
+  color: var(--gold-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin: 2rem 0 1.1rem;
+}
+.section-heading p { margin: 0.3rem 0 0; }
+/* Short gold underline, like the section titles in the reference */
+.section-heading h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 0.5rem;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+.subsection-title { margin: 0 0 1rem; }
+.subsection-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 0.5rem;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+.scope-label {
+  flex-shrink: 0;
+  padding: 0.25rem 0.9rem;
+  background: var(--black);
+  border-radius: 999px;
+  color: var(--gold);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.data-note {
+  margin-top: 2rem;
+  color: var(--stone);
+  font-size: 0.88rem;
+}
+
+/* Gold stat strip (directory) */
+.stat-band {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  margin: 0 0 2rem;
+  background: var(--gold);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+.stat-band div {
+  padding: 1.1rem 1rem;
+  text-align: center;
+  border-right: 1px solid rgba(17, 17, 17, 0.18);
+}
+.stat-band div:last-child { border-right: 0; }
+.stat-band strong {
+  display: block;
+  color: var(--black);
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.stat-band span {
+  color: var(--black);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 0.65rem 1.3rem;
+  background: var(--black);
+  border: 2px solid var(--black);
+  border-radius: var(--r-control);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+.button:hover { background: var(--gold); border-color: var(--gold); color: var(--black); }
+.button-sm { padding: 0.4rem 0.9rem; font-size: 0.88rem; }
+
+.button-primary { background: var(--gold); border-color: var(--gold); color: var(--black); }
+.button-primary:hover { background: var(--black); border-color: var(--black); color: var(--gold); }
+
+.button-outline { background: transparent; border-color: var(--black); color: var(--black); }
+.button-outline:hover { background: var(--black); border-color: var(--black); color: var(--gold); }
+
+.button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.back-link {
+  margin-bottom: 1.25rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--black);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.back-link:hover { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+/* ---------- Cards ---------- */
+.content-card {
+  padding: 1.5rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-card);
+}
+.content-card h2 { margin-bottom: 0.75rem; font-size: 1.35rem; }
+
+.empty-state {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  background: var(--gold-wash);
+  border: 2px dashed var(--gold);
+  border-radius: var(--r-card);
+  color: var(--stone);
+}
+.empty-state h2, .empty-state h3 { margin-bottom: 0.4rem; color: var(--black); }
+.empty-state p { margin: 0; }
+
+/* Black call-out panel with white text, like the "Schedule a campus tour" box */
+.notice {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--forest);
+  border-left: 6px solid var(--gold);
+  border-radius: 4px var(--r-card) var(--r-card) 4px;
+  color: #ececE6;
+  font-size: 0.95rem;
+}
+.notice strong { color: var(--gold); }
+
+/* ---------- Directory ---------- */
+.directory-tools { display: grid; gap: 1rem; }
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0 1rem;
+  background: var(--white);
+  border: 2px solid var(--black);
+  border-radius: var(--r-control);
+  box-shadow: var(--shadow-card);
+}
+.search-box:focus-within { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(196, 166, 79, 0.3); }
+.search-box span { color: var(--black); font-size: 1.25rem; }
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--charcoal);
+  font: inherit;
 }
 
-.App-link {
-  color: #61dafb;
+.filter-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+.filter-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 200px;
+  color: var(--black);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.filter-row select,
+.tuition-fees select {
+  padding: 0.6rem 0.75rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+  color: var(--charcoal);
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.filter-row select:focus { border-color: var(--gold); outline: 2px solid var(--gold); outline-offset: 1px; }
+
+.school-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.25rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.school-card {
+  border-top: 5px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.school-card:hover { box-shadow: var(--shadow-lift); }
+.school-card h3 { margin-top: 0.1rem; }
+.school-card p { margin: 0; font-size: 0.95rem; }
+.school-card .button { align-self: flex-start; margin-top: auto; }
+.school-card p + .button { margin-top: 0.75rem; }
+
+/* ---------- School details ---------- */
+.details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.details-main, .details-side { display: grid; gap: 1.5rem; }
+
+.program-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; }
+.program-chips span {
+  padding: 0.25rem 0.8rem;
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--black);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.info-list { display: grid; }
+.info-row {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.info-row:last-child { border-bottom: 0; }
+.info-row span { color: var(--stone); }
+.info-row strong { font-weight: 500; overflow-wrap: anywhere; }
+
+/* ---------- Courses ---------- */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+}
+.course-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.course-card:hover { border-color: var(--gold); box-shadow: var(--shadow-lift); }
+.course-card h3 { font-size: 1.05rem; }
+.course-card p { margin: 0; font-size: 0.9rem; }
+/* Selected program: solid forest green card with gold label */
+.course-card.selected {
+  background: var(--forest);
+  border-color: var(--forest);
+  border-bottom: 5px solid var(--gold);
+}
+.course-card.selected h3 { color: var(--white); }
+.course-card.selected .eyebrow { color: var(--gold); }
+.course-card.selected .muted { color: #cfcfc9; }
+
+.curriculum-section { margin-top: 2.5rem; }
+.curriculum-section .section-heading { margin-top: 0; }
+
+.year-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.year-tabs button {
+  padding: 0.45rem 1.1rem;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--black);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.year-tabs button:hover { background: var(--gold-soft); }
+.year-tabs button.active { background: var(--black); border-color: var(--black); color: var(--gold); }
+
+.curriculum-list, .admission-category-list { display: grid; gap: 0.9rem; }
+
+.semester-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--gold);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+.semester-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border: 0;
+  background: none;
+  color: var(--black);
+  font: inherit;
+  cursor: pointer;
+}
+.semester-toggle span { color: var(--black); font-size: 1.4rem; line-height: 1; }
+.semester-empty { padding: 0 1.25rem 1rem; margin: 0; }
+
+.subject-list { margin: 0; padding: 0 1.25rem 1.1rem 2.4rem; }
+.subject-list li { padding: 0.25rem 0; }
+.subject-list li::marker { color: var(--gold); }
+
+.admission-category-title { padding: 1rem 1.25rem 0.5rem; font-size: 1.1rem; }
+
+/* ---------- Admission ---------- */
+.admission-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.admission-layout .section-heading { margin-top: 0; }
+
+/* The application process is a forest green panel, so it stands out on the page */
+.admission-process {
+  background: var(--forest);
+  border-color: var(--forest);
+  border-bottom: 6px solid var(--gold);
+  color: #ececE6;
+}
+.admission-process h2 { margin-top: 0.25rem; color: var(--white); }
+.admission-process .eyebrow { color: var(--gold); }
+.admission-process .muted { color: #cfcfc9; }
+
+.steps-list { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps-list li {
+  position: relative;
+  padding: 0 0 1.1rem 2.5rem;
+  counter-increment: step;
+}
+.steps-list li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  display: grid;
+  place-items: center;
+  background: var(--gold);
+  border-radius: 50%;
+  color: var(--black);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.steps-list li:last-child { padding-bottom: 0; }
+
+/* ---------- Home (kept as it was; Home also has its own stylesheet) ---------- */
+.hero { max-width: 44rem; padding: 3rem 0 2rem; }
+.hero::before { content: ""; display: block; width: 72px; height: 5px; margin-bottom: 1.5rem; background: var(--gold); }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 1.25rem; }
+.hero-lead { max-width: 52ch; margin-bottom: 1.75rem; color: var(--stone); font-size: 1.15rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .details-grid, .admission-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  body { padding: 80px 16px 40px; }
+  .page-intro { padding: 1.5rem 1.25rem; }
+  .info-row { grid-template-columns: 1fr; gap: 0.1rem; }
+  .section-heading { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .school-card:hover, .course-card:hover { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
 }

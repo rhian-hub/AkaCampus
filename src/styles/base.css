@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap");
+
+/* ---------- Tokens ---------- */
+:root {
+  --ivory: #f7f3e8;
+  --paper: #fdfbf5;
+  --charcoal: #2b2e2c;
+  --stone: #686c66;
+  --forest: #1f4a38;
+  --forest-deep: #163828;
+  --gold: #c4a64f;
+  --gold-ink: #7a6636;
+  --gold-soft: #efe6cc;
+  --line: #e2dbc6;
+
+  --font-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --r-card: 14px;
+  --r-control: 8px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 84px 24px 56px;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--charcoal);
+}
+h1 { font-size: clamp(2rem, 4.2vw, 3rem); letter-spacing: -0.015em; }
+h2 { font-size: 1.55rem; letter-spacing: -0.01em; }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 0.9rem; }
+
+a { color: var(--forest); text-underline-offset: 3px; }
+a:hover { color: var(--forest-deep); }
+
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 3px;
+}
+
+.muted { color: var(--stone); }
+
+/* ---------- Layout ---------- */
+.page {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.page-intro {
+  max-width: 62ch;
+  margin-bottom: 2.25rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 3px solid var(--gold);
+}
+.page-intro h1 { margin: 0.35rem 0 0.75rem; }
+.page-intro p { margin: 0; color: var(--stone); font-size: 1.05rem; }
+.page-intro.compact { margin-bottom: 1.75rem; }
+
+.eyebrow {
+  display: block;
+  color: var(--gold-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin: 2rem 0 1.1rem;
+}
+.section-heading p { margin: 0.3rem 0 0; }
+
+.subsection-title { margin: 0 0 1rem; }
+
+.scope-label {
+  flex-shrink: 0;
+  padding: 0.2rem 0.8rem;
+  background: var(--gold);
+  border-radius: 999px;
+  color: var(--charcoal);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.data-note {
+  margin-top: 2rem;
+  color: var(--stone);
+  font-size: 0.88rem;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid var(--forest);
+  border-radius: var(--r-control);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.button-primary { background: var(--forest); color: var(--ivory); }
+.button-primary:hover { background: var(--gold); border-color: var(--gold); color: var(--charcoal); }
+.button-outline { background: transparent; color: var(--forest); }
+.button-outline:hover { background: var(--forest); color: var(--ivory); }
+
+.back-link {
+  margin-bottom: 1.25rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--forest);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.back-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Cards ---------- */
+.content-card {
+  padding: 1.5rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+}
+.content-card h2 { margin-bottom: 0.75rem; font-size: 1.35rem; }
+
+.empty-state {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border: 1px dashed var(--gold);
+  border-radius: var(--r-card);
+  color: var(--stone);
+}
+.empty-state h2, .empty-state h3 { margin-bottom: 0.4rem; color: var(--charcoal); }
+.empty-state p { margin: 0; }
+
+.notice {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--gold-soft);
+  border-left: 5px solid var(--gold);
+  border-radius: 4px var(--r-control) var(--r-control) 4px;
+  font-size: 0.95rem;
+}
+
+/* ---------- Shared responsive rules ---------- */
+@media (max-width: 560px) {
+  body { padding: 80px 16px 40px; }
+  .section-heading { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

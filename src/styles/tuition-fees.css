@@ -1,0 +1,49 @@
+.tuition-fees { max-width: 1080px; margin: 0 auto; }
+.tuition-fees h1 { margin-bottom: 0.4rem; }
+.tuition-fees .subtitle { color: var(--stone); margin-bottom: 1.5rem; }
+
+.tuition-fees .controls { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.tuition-fees .controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1 1 260px;
+  color: var(--stone);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.tuition-fees .controls select { width: 100%; }
+
+.tuition-fees .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+.tuition-fees .badge { padding: 0.2rem 0.75rem; border: 1px solid var(--line); border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+.tuition-fees .badge.official { background: var(--forest); border-color: var(--forest); color: var(--ivory); }
+.tuition-fees .badge.estimate { background: var(--gold-soft); border-color: var(--gold); }
+.tuition-fees .badge.group { color: var(--stone); }
+
+.tuition-fees .tabs { display: flex; gap: 1.5rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.tuition-fees .tab {
+  margin-bottom: -1px;
+  padding: 0.6rem 0;
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  color: var(--stone);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tuition-fees .tab:hover { color: var(--charcoal); }
+.tuition-fees .tab.active { color: var(--forest); border-bottom-color: var(--gold); }
+
+.tuition-fees table { width: 100%; border-collapse: collapse; margin-bottom: 1.25rem; background: var(--paper); border: 1px solid var(--line); }
+.tuition-fees th, .tuition-fees td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--line); text-align: right; }
+.tuition-fees th:first-child, .tuition-fees td:first-child { text-align: left; }
+.tuition-fees thead th { background: var(--gold-soft); font-size: 0.9rem; }
+.tuition-fees .total { font-weight: 700; color: var(--forest); }
+
+.tuition-fees .note { margin: 0 0 0.75rem; color: var(--stone); font-size: 0.9rem; }
+.tuition-fees .note.highlight { padding: 0.8rem 1rem; background: var(--gold-soft); border-left: 5px solid var(--gold); border-radius: 4px var(--r-control) var(--r-control) 4px; color: var(--charcoal); }
+
+@media (max-width: 560px) {
+  .tuition-fees th, .tuition-fees td { padding: 0.6rem 0.5rem; font-size: 0.85rem; }
+}

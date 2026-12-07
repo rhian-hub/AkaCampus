@@ -1,0 +1,144 @@
+/* Uses the palette tokens defined in aka.css */
+
+/* Top bar: hamburger + logo on a soft blurred ivory strip */
+.topbar {
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: rgba(247, 243, 232, 0.82);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 3px solid var(--gold);
+}
+
+.sidebar-toggle {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--forest);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.sidebar-toggle { border-color: var(--gold); }
+.sidebar-toggle:hover { background: var(--gold-soft); }
+
+.top-logo,
+.top-logo:visited {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--charcoal);
+  text-decoration: none;
+}
+.top-logo span { color: var(--forest); }
+
+/* Dim the page while the menu is open */
+.sidebar-backdrop { display: none; }
+.sidebar-backdrop.open {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 1040;
+  background: rgba(43, 46, 44, 0.45);
+}
+
+/* Sidebar panel: solid ivory, slides in from the left */
+.sidebar {
+  box-sizing: border-box;
+  position: fixed;
+  top: 12px;
+  bottom: 12px;
+  left: 12px;
+  width: 260px;
+  max-width: calc(100vw - 32px);
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 1rem 2rem;
+  overflow: hidden auto;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(43, 46, 44, 0.18);
+  transform: translateX(calc(-100% - 24px));
+  visibility: hidden;
+  transition: transform 0.25s, visibility 0.25s;
+}
+.sidebar.open { transform: translateX(0); visibility: visible; }
+
+.sidebar a,
+.sidebar a:visited {
+  color: var(--charcoal) !important;
+  text-decoration: none !important;
+}
+
+.sidebar .sidebar-brand {
+  flex-shrink: 0;
+  display: block;
+  padding: 1.25rem 1rem;
+  border-radius: 12px;
+  background: var(--forest);
+  border-bottom: 5px solid var(--gold);
+  text-align: left;
+}
+.sidebar-eyebrow, .sidebar-title { display: block; }
+.sidebar-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold) !important;
+}
+.sidebar-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--ivory) !important;
+}
+.sidebar .sidebar-brand .sidebar-eyebrow { color: var(--gold) !important; }
+.sidebar .sidebar-brand .sidebar-title { color: var(--ivory) !important; }
+
+.sidebar nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: background-color 0.15s;
+}
+.sidebar .nav-link:hover { background: var(--gold-soft); }
+.sidebar .nav-link.active {
+  background: var(--gold);
+  font-weight: 600;
+}
+
+/* Thin gold line at the foot of the panel */
+.sidebar-stripes {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--gold);
+}

@@ -1,0 +1,215 @@
+/* College directory, school details, courses and admission pages */
+/* ---------- Directory ---------- */
+.directory-tools { display: grid; gap: 1rem; }
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0 1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+}
+.search-box:focus-within { border-color: var(--forest); }
+.search-box span { color: var(--gold-ink); font-size: 1.2rem; }
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--charcoal);
+  font: inherit;
+}
+
+.filter-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+.filter-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 200px;
+  color: var(--stone);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.filter-row select,
+.tuition-fees select {
+  padding: 0.6rem 0.75rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+  color: var(--charcoal);
+  font: inherit;
+}
+
+.school-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.25rem;
+}
+
+.school-card {
+  border-top: 4px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.15s;
+}
+.school-card:hover { border-color: var(--gold); }
+.school-card h3 { margin-top: 0.1rem; }
+.school-card p { margin: 0; font-size: 0.95rem; }
+.school-card .button { align-self: flex-start; margin-top: auto; }
+.school-card p + .button { margin-top: 0.75rem; }
+
+/* ---------- School details ---------- */
+.details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.details-main, .details-side { display: grid; gap: 1.5rem; }
+
+.program-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; }
+.program-chips span {
+  padding: 0.25rem 0.75rem;
+  background: var(--gold-soft);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--charcoal);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.info-list { display: grid; }
+.info-row {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.info-row:last-child { border-bottom: 0; }
+.info-row span { color: var(--stone); }
+.info-row strong { font-weight: 500; overflow-wrap: anywhere; }
+
+/* ---------- Courses ---------- */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+}
+.course-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.course-card:hover { border-color: var(--gold); }
+.course-card.selected {
+  background: var(--gold-soft);
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.course-card h3 { font-size: 1.05rem; }
+.course-card p { margin: 0; font-size: 0.9rem; }
+
+.curriculum-section { margin-top: 2.5rem; }
+.curriculum-section .section-heading { margin-top: 0; }
+
+.year-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+.year-tabs button {
+  margin-bottom: -1px;
+  padding: 0.6rem 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--stone);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.year-tabs button:hover { color: var(--charcoal); }
+.year-tabs button.active { color: var(--forest); border-bottom: 3px solid var(--gold); }
+
+.curriculum-list, .admission-category-list { display: grid; gap: 0.9rem; }
+
+.semester-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  overflow: hidden;
+}
+.semester-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border: 0;
+  background: none;
+  color: var(--charcoal);
+  font: inherit;
+  cursor: pointer;
+}
+.semester-toggle span { color: var(--gold-ink); font-size: 1.3rem; line-height: 1; }
+.semester-empty { padding: 0 1.25rem 1rem; margin: 0; }
+
+.subject-list { margin: 0; padding: 0 1.25rem 1.1rem 2.4rem; }
+.subject-list li { padding: 0.25rem 0; }
+.subject-list li::marker { color: var(--gold); }
+
+.admission-category-title { padding: 1rem 1.25rem 0.5rem; font-size: 1.1rem; }
+
+/* ---------- Admission ---------- */
+.admission-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.admission-layout .section-heading { margin-top: 0; }
+.admission-process h2 { margin-top: 0.25rem; }
+
+.steps-list { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps-list li {
+  position: relative;
+  padding: 0 0 1.1rem 2.5rem;
+  counter-increment: step;
+}
+.steps-list li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  display: grid;
+  place-items: center;
+  background: var(--gold);
+  border-radius: 50%;
+  color: var(--charcoal);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.steps-list li:last-child { padding-bottom: 0; }
+
+@media (max-width: 860px) {
+  .details-grid, .admission-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .info-row { grid-template-columns: 1fr; gap: 0.1rem; }
+}
