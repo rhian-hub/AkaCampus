@@ -1,4 +1,7 @@
 const trackSubjects = {
+  CPST: ["Digital Literacy", "Technical Communication", "Computer Systems Fundamentals", "Office Productivity Applications", "Computer Hardware and Peripherals", "Business Communication", "Networking Fundamentals", "Records and Information Management", "Database Fundamentals", "Customer Service Operations", "Hospitality Service Fundamentals", "Food Safety and Sanitation", "Tourism and Travel Services", "Entrepreneurship and Small Business Operations", "Workplace Practicum", "Technical-Vocational Capstone"],
+  BSNEd: ["Introduction to Special Needs Education", "Human Development and Diversity", "Inclusive Education", "Assessment of Learners with Disabilities", "Learning Support Strategies", "Assistive Technology", "Behavior Support", "Individualized Education Planning", "Family and Community Partnerships", "Special Education Research", "Teaching Practicum", "Education Internship"],
+  BSITIND: ["Industrial Technology Fundamentals", "Technical Drafting", "Workshop Safety", "Materials and Processes", "Applied Electricity", "Production Technology", "Quality Control", "Industrial Management", "Technical Specialization", "Industry Practicum", "Project Development", "Technology Capstone"],
   BSCpE: ["Computer Engineering Fundamentals", "Digital Logic Design", "Programming Fundamentals", "Microprocessors", "Computer Architecture", "Data Communications", "Embedded Systems", "Computer Networks", "Software Engineering", "Engineering Design", "Computer Engineering Practicum", "Capstone Project"],
   DSAI: ["Data Collection Fundamentals", "Data Annotation", "Data Quality Assurance", "Machine Learning Basics", "Artificial Intelligence Concepts", "Data Annotation Practicum", "AI Project Preparation", "Industry Competency"],
   AIPA: ["AI Prompting Fundamentals", "Prompt Engineering", "Workflow Automation", "AI Tools and Applications", "Automation Design", "Data Handling", "AI Prompting Practicum", "Industry Competency"],
@@ -191,7 +194,6 @@ const schools = [
     email: "aklanpolytechnic@gmail.com",
     phone: "(036) 262-3203 / (036) 262-5751 / (036) 262-4628 / (036) 268-8762",
     website: "https://www.aklanpolytechnic.edu.ph",
-    additionalCampus: "Maritime Training Center, Tambak, New Washington, Aklan, Philippines",
     courses: [
       { id: "apc-1", name: "BS Marine Transportation", abbreviation: "BSMT", degree: "Undergraduate", category: "Undergraduate Programs", curriculum: buildCurriculum("BSMT", 4) },
       { id: "apc-2", name: "BS Marine Engineering", abbreviation: "BSMarE", degree: "Undergraduate", category: "Undergraduate Programs", curriculum: buildCurriculum("BSMarE", 4) },
@@ -751,6 +753,399 @@ const schools = [
       "Pay the required reservation fee.",
       "Submit proof of payment for validation.",
       "Prepare and submit the required admission documents to the Registrar's Office."
+    ]
+  },
+  {
+    id: 13,
+    name: "Panay Technological College, Inc.",
+    location: "Kalibo",
+    province: "Aklan",
+    type: "Private",
+    description: "Panay Technological College, Inc. is a private educational and technical-vocational institution in Kalibo, Aklan.",
+    about: "It provides skills-oriented training intended to prepare students for employment, particularly in service-related industries. Food and Beverage Services NC II is a verified training program. Other areas of study and a previously referenced Hotel and Restaurant Management degree have not been confirmed as current offerings.",
+    address: "M. Laserna Street, Poblacion, Kalibo, Aklan",
+    email: "brasoft2009@yahoo.com",
+    phone: "(036) 268-7667 / (036) 268-3857 / (036) 268-5152",
+    website: "https://ptcian.com.ph",
+    courses: [
+      {
+        id: "ptc-1",
+        name: "Food and Beverage Services NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Verified Training Programs",
+        curriculum: buildCurriculum("NCII", 1)
+      }
+    ],
+    requirements: [
+      {
+        category: "Possible requirements - confirm with the institution",
+        items: [
+          "Previous school records",
+          "Birth certificate",
+          "Identification photos",
+          "Other program-specific documents required by the institution"
+        ]
+      }
+    ],
+    admissionSteps: [
+      "Suggested process (not officially confirmed): Visit the school or contact its admissions office.",
+      "Ask for the currently available programs and enrollment requirements.",
+      "Complete the application or enrollment form provided by the institution.",
+      "Submit the required identification and educational documents.",
+      "Complete any enrollment assessment and payment, if applicable."
+    ]
+  },
+  {
+    id: 14,
+    name: "Verde Grande College, Inc.",
+    location: "Kalibo",
+    province: "Aklan",
+    type: "Private",
+    description: "Verde Grande College, Inc. is a private educational and technical-vocational institution located along Bayanihan Road in Pook, Kalibo, Aklan. It focuses on hospitality- and culinary-related training and is also identified in DepEd enrollment records as a senior high school.",
+    about: "TESDA records identify the institution as a provider of hospitality-related diploma training, including recognition of its Culinary Hospitality Technology program. Availability of individual training qualifications should be confirmed with the school.",
+    address: "645 Bayanihan Road, Pook, Kalibo, Aklan",
+    email: "verdegrandeculinaryschool@gmail.com",
+    phone: "(036) 268-8936 / 0937-076-7988",
+    website: "",
+    courses: [
+      {
+        id: "vgc-1",
+        name: "Three-Year Diploma Program in Hospitality Services Technology",
+        abbreviation: "HST",
+        degree: "Three-Year Diploma",
+        category: "Verified Diploma Programs",
+        curriculum: buildCurriculum("DHST", 3)
+      },
+      {
+        id: "vgc-2",
+        name: "Three-Year Diploma Program in Culinary Hospitality Technology",
+        abbreviation: "CHT",
+        degree: "Three-Year Diploma",
+        category: "Verified Diploma Programs",
+        curriculum: buildCurriculum("DHST", 3)
+      },
+      {
+        id: "vgc-3",
+        name: "Food and Beverage Services NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Other TESDA-Related Training Areas",
+        curriculum: buildCurriculum("NCII", 1)
+      },
+      {
+        id: "vgc-4",
+        name: "Bread and Pastry Production NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Other TESDA-Related Training Areas",
+        curriculum: buildCurriculum("DHST", 1)
+      },
+      {
+        id: "vgc-5",
+        name: "Cookery NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Other TESDA-Related Training Areas",
+        curriculum: buildCurriculum("DHST", 1)
+      },
+      {
+        id: "vgc-6",
+        name: "Housekeeping NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Other TESDA-Related Training Areas",
+        curriculum: buildCurriculum("DHST", 1)
+      },
+      {
+        id: "vgc-7",
+        name: "Bartending NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Other TESDA-Related Training Areas",
+        curriculum: buildCurriculum("NCII", 1)
+      }
+    ],
+    requirements: [
+      {
+        category: "Suggested documents - confirm with Verde Grande College",
+        items: [
+          "Completed school enrollment or training application form",
+          "Previous school records or highest educational attainment",
+          "Proof of identity, such as a PSA Birth Certificate",
+          "Recent identification photos",
+          "Any program-specific documents requested for hospitality or culinary training"
+        ]
+      }
+    ],
+    admissionNote: "A current official admission guide was not found. These suggested documents and steps should be confirmed with the school.",
+    admissionSteps: [
+      "Suggested process (not officially confirmed): Contact the school to ask about available hospitality programs.",
+      "Obtain and complete the enrollment form.",
+      "Submit the required educational and personal documents.",
+      "Attend any required orientation or assessment.",
+      "Complete enrollment."
+    ]
+  },
+  {
+    id: 15,
+    name: "Aklan Polytechnic College – Maritime Training Center",
+    location: "New Washington",
+    province: "Aklan",
+    type: "Private",
+    institutionKind: "Maritime training facility",
+    description: "The Aklan Polytechnic College Maritime Training Center is a maritime training facility operated by Aklan Polytechnic College. It is located separately from the main college campus in Kalibo, along the coastal area of Tambak, New Washington.",
+    about: "The center supports the parent college's maritime education activities and training. It is listed separately here as a directory entry for the facility, but it is not an independent college. Maritime degree programs and related training areas are associated with Aklan Polytechnic College; availability or delivery at this center is not confirmed.",
+    address: "Tambak, New Washington, Aklan, Philippines",
+    email: "",
+    phone: "",
+    website: "https://www.aklanpolytechnic.edu.ph",
+    parentInstitution: "Aklan Polytechnic College",
+    parentMainCampusAddress: "Quezon Avenue, Kalibo, Aklan",
+    parentMainCampusPhone: "(036) 262-5751",
+    relatedDegreePrograms: [
+      "Bachelor of Science in Marine Transportation (BSMT)",
+      "Bachelor of Science in Marine Engineering (BSMarE)"
+    ],
+    relatedTrainingAreas: [
+      "Marine safety and shipboard training",
+      "Navigation and deck operations",
+      "Marine engineering and engine operations",
+      "Maritime skills development"
+    ],
+    programNote: "The degree programs are listed by the parent college. Their delivery at this center and the listed training areas as separately enrolled courses have not been confirmed.",
+    courses: [
+      {
+        id: "apc-mtc-1",
+        name: "BS Marine Transportation",
+        abbreviation: "BSMT",
+        degree: "Parent college degree program",
+        category: "Aklan Polytechnic College programs - center availability unconfirmed",
+        description: "Listed by Aklan Polytechnic College. Delivery at the Maritime Training Center and this sample curriculum are not officially confirmed.",
+        curriculum: buildCurriculum("BSMT", 4)
+      },
+      {
+        id: "apc-mtc-2",
+        name: "BS Marine Engineering",
+        abbreviation: "BSMarE",
+        degree: "Parent college degree program",
+        category: "Aklan Polytechnic College programs - center availability unconfirmed",
+        description: "Listed by Aklan Polytechnic College. Delivery at the Maritime Training Center and this sample curriculum are not officially confirmed.",
+        curriculum: buildCurriculum("BSMarE", 4)
+      }
+    ],
+    requirements: [
+      {
+        category: "Items to confirm with Aklan Polytechnic College",
+        items: [
+          "Current application or enrollment form and schedule",
+          "Required academic records and personal identification documents",
+          "Any program-specific medical clearance",
+          "Any facility-specific screening, training assessment, or additional documents"
+        ]
+      }
+    ],
+    admissionNote: "Admission inquiries should be directed to Aklan Polytechnic College. The steps below are suggested and are not an official admission procedure.",
+    admissionSteps: [
+      "Contact Aklan Polytechnic College.",
+      "Ask which maritime programs and training services are available at the center.",
+      "Complete the applicable application or enrollment form.",
+      "Submit the required academic and personal documents.",
+      "Complete any program-specific screening, medical requirements, or training assessments."
+    ]
+  },
+  {
+    id: 16,
+    name: "Lezo Technical College, Inc.",
+    location: "Lezo",
+    province: "Aklan",
+    type: "Private",
+    description: "Lezo Technical College is a private educational institution in Poblacion, Lezo, Aklan. Its history dates back to 1947, and it was converted into Lezo Technical College, Inc. in 2009.",
+    about: "The institution provides technical and vocational education. Recent DepEd records also identify it as an active school offering junior and senior high school education; these high-school levels are not included in this college curriculum profile. Food and Beverage Services NC II is a verified TESDA training qualification. Other suggested technical-vocational areas have not been confirmed as current offerings.",
+    address: "Poblacion, Lezo, Aklan, Philippines (St. Isidro Street)",
+    email: "denostallane@yahoo.com.ph",
+    phone: "(036) 274-7021",
+    website: "",
+    courses: [
+      {
+        id: "ltc-1",
+        name: "Food and Beverage Services NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Verified TESDA Training Qualification",
+        curriculum: buildCurriculum("NCII", 1)
+      }
+    ],
+    requirements: [
+      {
+        category: "Possible documents - confirm with the school",
+        items: [
+          "Previous school records or report cards",
+          "Certificate of Good Moral Character, if required",
+          "PSA Birth Certificate or other proof of identity",
+          "Recent identification photos",
+          "Any program-specific documents required for Food and Beverage Services NC II"
+        ]
+      }
+    ],
+    admissionNote: "A current official admission guide was not found. The following steps are suggested and should be confirmed with the school.",
+    admissionSteps: [
+      "Visit or contact Lezo Technical College.",
+      "Ask about the available technical-vocational programs.",
+      "Obtain and complete the enrollment form.",
+      "Submit the required school records and personal documents.",
+      "Complete any required assessment and enrollment procedures."
+    ]
+  },
+  {
+    id: 17,
+    name: "Libacao College of Science and Technology",
+    location: "Libacao",
+    province: "Aklan",
+    type: "Public",
+    description: "Libacao College of Science and Technology is a public local government college established in 2003. Located in Libacao, Aklan, it provides tertiary education to students in the municipality and nearby communities.",
+    about: "The institution is listed in CHED's Higher Education Institution Directory as a Local Government College/University. The degree programs and specializations below are reported offerings; current enrollment availability should be confirmed with the college.",
+    address: "Bonifacio Street, Poblacion, Libacao, Aklan",
+    email: "libacaocollegescience@gmail.com",
+    phone: "(036) 273-2224 / (036) 273-2028 / (036) 273-2099 / (036) 267-3993",
+    website: "",
+    courses: [
+      {
+        id: "lcst-1",
+        name: "Bachelor of Special Needs Education",
+        abbreviation: "BSNEd",
+        degree: "Undergraduate",
+        category: "Reported College Degree Programs - confirm availability",
+        description: "Education for learners with special educational needs. Reported program; confirm current availability with the college.",
+        curriculum: buildCurriculum("BSNEd", 4)
+      },
+      {
+        id: "lcst-2",
+        name: "BS Hospitality Management",
+        abbreviation: "BSHM",
+        degree: "Undergraduate",
+        category: "Reported College Degree Programs - confirm availability",
+        description: "Hotel, restaurant, and hospitality operations. Reported program; confirm current availability with the college.",
+        curriculum: buildCurriculum("BSHM", 4)
+      },
+      {
+        id: "lcst-3",
+        name: "Bachelor of Science in Industrial Technology",
+        abbreviation: "BSIT - Industrial Technology",
+        degree: "Undergraduate",
+        category: "Reported College Degree Programs - confirm availability",
+        description: "Applied industrial and technical skills. Reported specializations: Garments, Fashion and Design Technology; Food Services Management; Automotive Technology. Confirm current availability with the college.",
+        curriculum: buildCurriculum("BSITIND", 4)
+      }
+    ],
+    requirements: [
+      {
+        category: "Reported requirements - confirm with the Registrar",
+        items: [
+          "Enrollment notice",
+          "Two (2) 2 x 2 identification pictures",
+          "One (1) long brown envelope",
+          "Original Certificate of Good Moral Character",
+          "Original Form 138",
+          "Photocopy of PSA Birth Certificate"
+        ]
+      }
+    ],
+    admissionNote: "These reported requirements and steps should be confirmed with the Registrar before relying on them as current.",
+    admissionSteps: [
+      "Visit the Registrar's Office and obtain an enrollment form.",
+      "Complete the form and submit the required documents.",
+      "Have the enrollment form evaluated by the appropriate college office.",
+      "Submit the evaluated form to the Registrar's Office.",
+      "Complete the admission process and receive the class card."
+    ]
+  },
+  {
+    id: 18,
+    name: "Joselito Alba Vocational and Technical School, Inc. (JAVTES)",
+    location: "Kalibo",
+    province: "Aklan",
+    type: "Private",
+    description: "Joselito Alba Vocational and Technical School, Inc. (JAVTES) is a private vocational and technical educational institution located in Kalibo, Aklan.",
+    about: "The school provides technical-vocational learning opportunities. Food and Beverage Services NC II is a verified TESDA qualification. Other suggested employment-related areas have not been confirmed as current offerings. High-school levels are intentionally not listed in this college and vocational-program profile.",
+    address: "Archbishop Reyes Street, Poblacion, Kalibo, Aklan",
+    additionalAddressReference: "San Lorenzo Drive, Calachuchi Road, Andagao, Kalibo. This reference appears in a separate listing; confirm the current campus address with the school.",
+    email: "chania91cj@yahoo.com",
+    phone: "(036) 268-4320",
+    website: "",
+    courses: [
+      {
+        id: "javtes-1",
+        name: "Food and Beverage Services NC II",
+        abbreviation: "NC II",
+        degree: "TESDA Qualification",
+        category: "Verified TESDA Qualification",
+        curriculum: buildCurriculum("NCII", 1)
+      }
+    ],
+    requirements: [
+      {
+        category: "Suggested documents - confirm with JAVTES",
+        items: [
+          "Completed school or TESDA training enrollment form",
+          "Previous school records or highest educational attainment",
+          "Proof of identity, such as a PSA Birth Certificate",
+          "Recent identification photos",
+          "Any program-specific documents required for Food and Beverage Services NC II"
+        ]
+      }
+    ],
+    admissionNote: "A current official admission guide was not found. The following steps are suggested and should be confirmed with the school.",
+    admissionSteps: [
+      "Contact the school to ask about available vocational programs.",
+      "Obtain the enrollment form.",
+      "Submit the required school records and personal documents.",
+      "Complete any required screening or assessment.",
+      "Finalize enrollment with the school office."
+    ]
+  },
+  {
+    id: 19,
+    name: "Central Panay College of Science and Technology, Inc.",
+    location: "Kalibo",
+    province: "Aklan",
+    type: "Private",
+    description: "Central Panay College of Science and Technology, Inc. is a private educational institution located in Barangay Estancia, Kalibo, Aklan.",
+    about: "The information provided identifies the institution as offering basic education, including a Technical-Vocational-Livelihood track. High-school levels are intentionally excluded from this college and vocational-program profile. No post-secondary degree or technical-vocational training program has been verified for listing as a course.",
+    address: "Barangay Estancia, Kalibo, Aklan, Philippines",
+    email: "",
+    phone: "",
+    website: "",
+    courses: [
+      {
+        id: "cpst-1",
+        name: "Technical-Vocational Studies",
+        abbreviation: "TVS",
+        degree: "Technical-Vocational Program",
+        category: "Technical-Vocational Studies",
+        description: "Subjects cover digital systems, office operations, business, hospitality, and tourism-related skills.",
+        curriculum: buildCurriculum("CPST", 4)
+      }
+    ],
+    requirements: [
+      {
+        category: "Suggested documents - confirm with the school",
+        items: [
+          "Completed application or enrollment form",
+          "Previous school records or highest educational attainment",
+          "Proof of identity, such as a PSA Birth Certificate",
+          "Recent identification photos",
+          "Any program-specific documents requested by the school"
+        ]
+      }
+    ],
+    admissionNote: "A current official admission guide was not found. These generic requirements and steps are suggestions and should be confirmed with the school.",
+    admissionSteps: [
+      "Visit the school or contact its administration.",
+      "Ask about current post-secondary or technical-vocational offerings.",
+      "Obtain and complete the applicable enrollment form.",
+      "Submit the required student records and personal documents.",
+      "Complete the school's enrollment and assessment procedures."
     ]
   }
 ];
